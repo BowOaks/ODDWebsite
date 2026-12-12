@@ -98,5 +98,9 @@ iframe {
 }
 
 .site-content {
-    padding-top: 77px;
+    padding-top: 108px;
+}
+
+body.page-template-onepage .site-content {
+    padding-top: 0;
 }

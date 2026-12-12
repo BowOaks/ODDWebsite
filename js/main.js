@@ -35,7 +35,7 @@
                 if (target) {
                     e.preventDefault();
                     var header = document.querySelector('.header-holder');
-                    var offset = header ? header.offsetHeight : 0;
+                    var offset = header ? header.offsetHeight + 20 : 0;
                     var top = target.getBoundingClientRect().top + window.pageYOffset - offset;
                     window.scrollTo({ top: top, behavior: 'smooth' });
                     if (toggle && menuHolder) {
