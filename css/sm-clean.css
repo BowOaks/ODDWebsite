@@ -1,0 +1,29 @@
+.sm,
+.sm ul,
+.sm li {
+    display: block;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    line-height: normal;
+    direction: ltr;
+    text-align: left;
+}
+
+.sm-clean a {
+    position: relative;
+    display: block;
+    text-decoration: none;
+}
+
+@media (min-width: 1021px) {
+    .sm-clean > li {
+        float: left;
+    }
+
+    .sm-clean:after {
+        content: "";
+        display: block;
+        clear: both;
+    }
+}
